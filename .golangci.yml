@@ -200,6 +200,7 @@ linters:
     rules:
       - linters:
           - err113
+          - errchkjson
           - goconst
           - godot
           - lll

@@ -276,7 +276,7 @@ func (c *Creds) emitProfile() (err error) {
 	ep.SessionTTL = 0
 	ep.SkewPad = 0
 
-	b, err := json.Marshal(ep)
+	b, err := json.Marshal(ep, json.WithMarshalers(durationToJS))
 	if err != nil {
 		return
 	}
